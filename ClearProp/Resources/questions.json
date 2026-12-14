@@ -1,0 +1,2312 @@
+[
+ {
+  "id": "r1",
+  "a": "REG",
+  "q": "Without a waiver, what is the maximum altitude for a small UA in open terrain?",
+  "o": [
+   "400 ft AGL",
+   "400 ft MSL",
+   "500 ft AGL"
+  ],
+  "c": 0,
+  "x": "Stay at or below 400 feet above ground level, unless you are within 400 feet of a structure.",
+  "r": "14 CFR 107.51(b)",
+  "fig": null
+ },
+ {
+  "id": "r2",
+  "a": "REG",
+  "q": "You are inspecting a 600 ft tower. How high may you fly?",
+  "o": [
+   "1,000 ft AGL, staying within a 400 ft radius of the tower",
+   "400 ft AGL, since the limit never changes",
+   "1,200 ft AGL, if you stay in Class G airspace"
+  ],
+  "c": 0,
+  "x": "Within 400 feet of a structure you may climb to 400 feet above its uppermost limit: 600 + 400 = 1,000 ft AGL.",
+  "r": "14 CFR 107.51(b)",
+  "fig": null
+ },
+ {
+  "id": "r3",
+  "a": "REG",
+  "q": "What is the maximum groundspeed for a small UA?",
+  "o": [
+   "87 knots (100 mph)",
+   "100 knots (115 mph)",
+   "87 mph (76 knots)"
+  ],
+  "c": 0,
+  "x": "Part 107 caps groundspeed at 87 knots, which is 100 mph.",
+  "r": "14 CFR 107.51(a)",
+  "fig": null
+ },
+ {
+  "id": "r4",
+  "a": "REG",
+  "q": "What minimum flight visibility is required from the control station?",
+  "o": [
+   "3 statute miles",
+   "1 statute mile",
+   "5 statute miles"
+  ],
+  "c": 0,
+  "x": "Flight visibility from the control station must be at least 3 statute miles.",
+  "r": "14 CFR 107.51(c)",
+  "fig": null
+ },
+ {
+  "id": "r5",
+  "a": "REG",
+  "q": "What is the minimum distance a small UA must keep from clouds?",
+  "o": [
+   "500 ft below and 2,000 ft horizontally",
+   "1,000 ft below and 2,000 ft horizontally",
+   "500 ft below and 1,000 ft horizontally"
+  ],
+  "c": 0,
+  "x": "Keep at least 500 feet below the cloud and 2,000 feet horizontally from it.",
+  "r": "14 CFR 107.51(d)",
+  "fig": null
+ },
+ {
+  "id": "r6",
+  "a": "REG",
+  "q": "Which aircraft can be flown under Part 107 as a small UA?",
+  "o": [
+   "One weighing less than 55 lb, including everything on board",
+   "One weighing up to 55 lb, not counting the payload",
+   "One weighing less than 25 lb at takeoff"
+  ],
+  "c": 0,
+  "x": "A small UA weighs less than 55 pounds at takeoff, including everything on board or attached.",
+  "r": "14 CFR 107.3",
+  "fig": null
+ },
+ {
+  "id": "r7",
+  "a": "REG",
+  "q": "When must an accident be reported to the FAA?",
+  "o": [
+   "Within 10 calendar days, if it caused serious injury, loss of consciousness, or over $500 of damage to other property",
+   "Within 24 hours, for any damage to the drone",
+   "Within 30 days, only if someone was hospitalized"
+  ],
+  "c": 0,
+  "x": "Report within 10 calendar days if anyone is seriously injured or loses consciousness, or if property other than the UA has damage over $500.",
+  "r": "14 CFR 107.9",
+  "fig": null
+ },
+ {
+  "id": "r8",
+  "a": "REG",
+  "q": "Who may ask to see your remote pilot certificate?",
+  "o": [
+   "The FAA, NTSB, TSA, or any federal, state or local law enforcement officer",
+   "Only an FAA inspector",
+   "Any property owner where you are flying"
+  ],
+  "c": 0,
+  "x": "You must present your certificate and ID on request to the FAA, NTSB, TSA, or a law enforcement officer.",
+  "r": "14 CFR 107.7(a)",
+  "fig": null
+ },
+ {
+  "id": "r9",
+  "a": "REG",
+  "q": "What is the minimum age to hold a remote pilot certificate?",
+  "o": [
+   "16",
+   "14",
+   "18"
+  ],
+  "c": 0,
+  "x": "Applicants must be at least 16 years old.",
+  "r": "14 CFR 107.61",
+  "fig": null
+ },
+ {
+  "id": "r10",
+  "a": "REG",
+  "q": "How often must a remote pilot complete recurrent training?",
+  "o": [
+   "Every 24 calendar months",
+   "Every 12 calendar months",
+   "Every 36 calendar months"
+  ],
+  "c": 0,
+  "x": "To keep flying under Part 107, complete recurrent training within the previous 24 calendar months.",
+  "r": "14 CFR 107.65",
+  "fig": null
+ },
+ {
+  "id": "r11",
+  "a": "REG",
+  "q": "What alcohol rule applies to remote pilots?",
+  "o": [
+   "No alcohol within 8 hours and blood alcohol below 0.04%",
+   "No alcohol within 12 hours and below 0.02%",
+   "No alcohol within 8 hours and below 0.08%"
+  ],
+  "c": 0,
+  "x": "Part 107 applies the same rule as manned pilots: 8 hours bottle to throttle and under 0.04% BAC.",
+  "r": "14 CFR 107.27, 91.17",
+  "fig": null
+ },
+ {
+  "id": "r12",
+  "a": "REG",
+  "q": "When may you operate a small UA from a moving car?",
+  "o": [
+   "Only over a sparsely populated area",
+   "Never",
+   "Any time, if a visual observer drives"
+  ],
+  "c": 0,
+  "x": "Operating from a moving land or water vehicle is allowed only over sparsely populated areas. Never from a moving aircraft.",
+  "r": "14 CFR 107.25",
+  "fig": null
+ },
+ {
+  "id": "r13",
+  "a": "REG",
+  "q": "Without a waiver, how many small UA may one remote pilot fly at a time?",
+  "o": [
+   "One",
+   "Two, with a visual observer",
+   "Up to five in a swarm"
+  ],
+  "c": 0,
+  "x": "A person may not operate or act as remote PIC for more than one UA at a time without a waiver.",
+  "r": "14 CFR 107.35",
+  "fig": null
+ },
+ {
+  "id": "r14",
+  "a": "REG",
+  "q": "What is required to fly at night under Part 107?",
+  "o": [
+   "Current training or testing that covers night ops, and anti-collision lights visible for 3 statute miles",
+   "A night waiver from the FAA",
+   "Navigation lights visible for 1 statute mile"
+  ],
+  "c": 0,
+  "x": "Night flight needs up-to-date night training or testing and anti-collision lighting visible for at least 3 statute miles.",
+  "r": "14 CFR 107.29",
+  "fig": null
+ },
+ {
+  "id": "r15",
+  "a": "REG",
+  "q": "In the contiguous US, civil twilight is:",
+  "o": [
+   "30 minutes before official sunrise to sunrise, and sunset to 30 minutes after",
+   "1 hour before sunrise and 1 hour after sunset",
+   "Any time the sun is below the horizon"
+  ],
+  "c": 0,
+  "x": "Civil twilight runs 30 minutes before official sunrise and 30 minutes after official sunset. Anti-collision lights are required then too.",
+  "r": "14 CFR 107.29",
+  "fig": null
+ },
+ {
+  "id": "r16",
+  "a": "REG",
+  "q": "Which drones flown under Part 107 must be registered?",
+  "o": [
+   "All of them, regardless of weight",
+   "Only those over 0.55 lb (250 g)",
+   "Only those over 5 lb"
+  ],
+  "c": 0,
+  "x": "The under-250 g exemption only applies to recreational flyers. Part 107 aircraft are registered whatever they weigh.",
+  "r": "14 CFR Part 48",
+  "fig": null
+ },
+ {
+  "id": "r17",
+  "a": "REG",
+  "q": "How long is a small UA registration valid?",
+  "o": [
+   "3 years",
+   "1 year",
+   "Until the drone is sold"
+  ],
+  "c": 0,
+  "x": "Registration must be renewed every 3 years.",
+  "r": "14 CFR Part 48",
+  "fig": null
+ },
+ {
+  "id": "r18",
+  "a": "REG",
+  "q": "Where must the registration number be displayed?",
+  "o": [
+   "On an external surface of the aircraft",
+   "Inside the battery compartment",
+   "On the remote controller"
+  ],
+  "c": 0,
+  "x": "The registration number must be visible on an external surface of the aircraft.",
+  "r": "14 CFR 48.205",
+  "fig": null
+ },
+ {
+  "id": "r19",
+  "a": "REG",
+  "q": "Which is a valid way to meet Remote ID rules?",
+  "o": [
+   "A standard Remote ID drone, a broadcast module, or flying in a FAA-Recognized Identification Area",
+   "Turning on ADS-B Out",
+   "Writing your phone number on the drone"
+  ],
+  "c": 0,
+  "x": "Part 89 allows standard Remote ID aircraft, broadcast modules, or flight within a FRIA.",
+  "r": "14 CFR Part 89",
+  "fig": null
+ },
+ {
+  "id": "r20",
+  "a": "REG",
+  "q": "Which of these can never be waived under Part 107?",
+  "o": [
+   "Carrying hazardous materials",
+   "Beyond visual line of sight",
+   "Flying multiple aircraft"
+  ],
+  "c": 0,
+  "x": "The hazardous materials ban (107.36) is not on the list of waivable sections.",
+  "r": "14 CFR 107.205",
+  "fig": null
+ },
+ {
+  "id": "r21",
+  "a": "REG",
+  "q": "May you drop an object from a small UA?",
+  "o": [
+   "Yes, if it does not create an undue hazard to people or property",
+   "No, never",
+   "Only with a waiver"
+  ],
+  "c": 0,
+  "x": "Dropping objects is allowed when it does not create an undue hazard to persons or property.",
+  "r": "14 CFR 107.23(b)",
+  "fig": null
+ },
+ {
+  "id": "r22",
+  "a": "REG",
+  "q": "A small UA must yield the right of way to:",
+  "o": [
+   "All other aircraft",
+   "Only aircraft with passengers",
+   "Only aircraft below 400 ft"
+  ],
+  "c": 0,
+  "x": "Always yield to every manned aircraft, and never pass so close as to create a collision hazard.",
+  "r": "14 CFR 107.37(a)",
+  "fig": null
+ },
+ {
+  "id": "r23",
+  "a": "REG",
+  "q": "Is a visual observer required?",
+  "o": [
+   "No, it is optional",
+   "Yes, for every flight",
+   "Only above 200 ft AGL"
+  ],
+  "c": 0,
+  "x": "A visual observer may be used but is not required.",
+  "r": "14 CFR 107.33",
+  "fig": null
+ },
+ {
+  "id": "r24",
+  "a": "REG",
+  "q": "Who has final authority for a small UAS operation?",
+  "o": [
+   "The remote pilot in command",
+   "The person manipulating the controls",
+   "The aircraft owner"
+  ],
+  "c": 0,
+  "x": "The remote PIC is directly responsible for and is the final authority on the operation.",
+  "r": "14 CFR 107.19",
+  "fig": null
+ },
+ {
+  "id": "r25",
+  "a": "REG",
+  "q": "Which drone qualifies for Category 1 operations over people?",
+  "o": [
+   "One weighing 0.55 lb or less with no exposed rotating parts that could lacerate skin",
+   "Any drone under 2 lb with prop guards",
+   "Any drone with an FAA declaration of compliance"
+  ],
+  "c": 0,
+  "x": "Category 1 needs 0.55 lb or less including everything on board, and no exposed rotating parts that would lacerate skin.",
+  "r": "14 CFR 107.110",
+  "fig": null
+ },
+ {
+  "id": "r26",
+  "a": "REG",
+  "q": "When is sustained flight over an open-air assembly allowed?",
+  "o": [
+   "Only when the operation meets Remote ID requirements",
+   "Never, under any category",
+   "Whenever the drone is under 0.55 lb"
+  ],
+  "c": 0,
+  "x": "Sustained flight over open-air assemblies is allowed only if the operation meets Remote ID requirements, plus the category rules.",
+  "r": "14 CFR 107.110–107.140",
+  "fig": null
+ },
+ {
+  "id": "r27",
+  "a": "REG",
+  "q": "If the FAA asks, you must:",
+  "o": [
+   "Make your small UAS available for inspection or testing",
+   "Surrender your certificate",
+   "Fly a demonstration flight within 24 hours"
+  ],
+  "c": 0,
+  "x": "On FAA request, make the UAS and required records available for inspection or testing.",
+  "r": "14 CFR 107.7(b)",
+  "fig": null
+ },
+ {
+  "id": "r28",
+  "a": "REG",
+  "q": "During an in-flight emergency, the remote PIC may:",
+  "o": [
+   "Deviate from Part 107 as needed, and send a report if the FAA asks",
+   "Never deviate from the rules",
+   "Deviate only after calling ATC"
+  ],
+  "c": 0,
+  "x": "In an emergency you may deviate to the extent needed. File a written report only if the FAA requests one.",
+  "r": "14 CFR 107.21",
+  "fig": null
+ },
+ {
+  "id": "r29",
+  "a": "REG",
+  "q": "Before flight, the remote PIC must assess:",
+  "o": [
+   "Weather, airspace, people and property on the ground, and other hazards",
+   "Only the battery level",
+   "Only whether the airspace needs authorization"
+  ],
+  "c": 0,
+  "x": "Preflight familiarization covers local weather, airspace and restrictions, people and property on the ground, and other hazards.",
+  "r": "14 CFR 107.49",
+  "fig": null
+ },
+ {
+  "id": "r30",
+  "a": "REG",
+  "q": "Who must check that the small UAS is in condition for safe operation?",
+  "o": [
+   "The remote PIC, before each flight",
+   "The manufacturer, once a year",
+   "An FAA-certified mechanic"
+  ],
+  "c": 0,
+  "x": "The remote PIC checks the aircraft is in a condition for safe operation before every flight.",
+  "r": "14 CFR 107.15",
+  "fig": null
+ },
+ {
+  "id": "a1",
+  "a": "AIR",
+  "q": "Which airspace never requires ATC authorization for Part 107 flights?",
+  "o": [
+   "Class G",
+   "Class D",
+   "Class E surface area"
+  ],
+  "c": 0,
+  "x": "Class G is uncontrolled. Classes B, C, D and Class E surface areas at airports need authorization.",
+  "r": "14 CFR 107.41",
+  "fig": null
+ },
+ {
+  "id": "a2",
+  "a": "AIR",
+  "q": "Where do you need ATC authorization before flying?",
+  "o": [
+   "Class B, C, D, and Class E surface areas designated for an airport",
+   "Only Class B",
+   "Anywhere within 5 miles of any airport"
+  ],
+  "c": 0,
+  "x": "Authorization is required in Class B, C, D, and within the lateral limits of Class E surface areas at airports.",
+  "r": "14 CFR 107.41",
+  "fig": null
+ },
+ {
+  "id": "a3",
+  "a": "AIR",
+  "q": "What does LAANC provide?",
+  "o": [
+   "Near real-time airspace authorizations up to UAS facility map altitudes",
+   "Waivers for night flight",
+   "Weather briefings for drone pilots"
+  ],
+  "c": 0,
+  "x": "LAANC gives near real-time authorization in controlled airspace, up to the altitudes on UAS facility maps.",
+  "r": "FAA LAANC program",
+  "fig": null
+ },
+ {
+  "id": "a4",
+  "a": "AIR",
+  "q": "On a sectional chart, what airspace does this boundary mark?",
+  "o": [
+   "Class B",
+   "Class C",
+   "Class D"
+  ],
+  "c": 0,
+  "x": "A solid blue line marks Class B airspace.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "B"
+ },
+ {
+  "id": "a5",
+  "a": "AIR",
+  "q": "On a sectional chart, what airspace does this boundary mark?",
+  "o": [
+   "Class C",
+   "Class B",
+   "Class E surface area"
+  ],
+  "c": 0,
+  "x": "A solid magenta line marks Class C airspace.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "C"
+ },
+ {
+  "id": "a6",
+  "a": "AIR",
+  "q": "On a sectional chart, what airspace does this boundary mark?",
+  "o": [
+   "Class D",
+   "Class B",
+   "Class G"
+  ],
+  "c": 0,
+  "x": "A dashed blue line marks Class D airspace.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "D"
+ },
+ {
+  "id": "a7",
+  "a": "AIR",
+  "q": "On a sectional chart, what airspace does this boundary mark?",
+  "o": [
+   "Class E starting at the surface",
+   "Class C",
+   "Class E starting at 700 ft AGL"
+  ],
+  "c": 0,
+  "x": "A dashed magenta line marks a Class E surface area.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "E"
+ },
+ {
+  "id": "a8",
+  "a": "AIR",
+  "q": "Outside this shaded magenta band, Class E airspace begins at:",
+  "o": [
+   "1,200 ft AGL",
+   "700 ft AGL",
+   "The surface"
+  ],
+  "c": 0,
+  "x": "The fuzzy side of a magenta vignette faces the area where Class E starts at 700 ft AGL. Outside it, Class E starts at 1,200 ft AGL.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "V"
+ },
+ {
+  "id": "a9",
+  "a": "AIR",
+  "q": "Inside the shaded edge of a magenta vignette, Class E begins at:",
+  "o": [
+   "700 ft AGL",
+   "1,200 ft AGL",
+   "14,500 ft MSL"
+  ],
+  "c": 0,
+  "x": "Magenta shading means Class E begins at 700 ft AGL. Blue shading means it begins at 1,200 ft AGL.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "a10",
+  "a": "AIR",
+  "q": "How tall is this obstruction above the ground?",
+  "o": [
+   "1,249 ft",
+   "1,549 ft",
+   "300 ft"
+  ],
+  "c": 0,
+  "x": "The bold figure is the top in feet MSL. The figure in parentheses is its height above ground level.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": "OB"
+ },
+ {
+  "id": "a11",
+  "a": "AIR",
+  "q": "A military training route labeled IR1206 is flown:",
+  "o": [
+   "At or below 1,500 ft AGL",
+   "Above 1,500 ft AGL",
+   "Only above 10,000 ft MSL"
+  ],
+  "c": 0,
+  "x": "Four-digit MTRs are at or below 1,500 ft AGL. Three-digit routes have segments above 1,500 ft AGL.",
+  "r": "Aeronautical Information Manual 3-5-2",
+  "fig": null
+ },
+ {
+  "id": "a12",
+  "a": "AIR",
+  "q": "What does a prohibited area, such as P-56, mean for you?",
+  "o": [
+   "Flight is not allowed",
+   "Flight is allowed with a call to ATC",
+   "Flight is allowed above 400 ft"
+  ],
+  "c": 0,
+  "x": "Flight in prohibited areas is not permitted, usually for national security.",
+  "r": "Aeronautical Information Manual 3-4-2",
+  "fig": null
+ },
+ {
+  "id": "a13",
+  "a": "AIR",
+  "q": "A Military Operations Area (MOA) is:",
+  "o": [
+   "Airspace where military training happens; not prohibited, but use caution",
+   "Closed to all civil aircraft",
+   "Only active on weekends"
+  ],
+  "c": 0,
+  "x": "MOAs separate military training from IFR traffic. VFR and drone flights are allowed, with extra vigilance.",
+  "r": "Aeronautical Information Manual 3-4-5",
+  "fig": null
+ },
+ {
+  "id": "a14",
+  "a": "AIR",
+  "q": "On a sectional, a blue airport symbol means the airport:",
+  "o": [
+   "Has an operating control tower",
+   "Has no control tower",
+   "Is closed"
+  ],
+  "c": 0,
+  "x": "Blue symbols are towered airports. Magenta symbols are non-towered.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "a15",
+  "a": "AIR",
+  "q": "What is the CTAF used for?",
+  "o": [
+   "Pilots self-announcing positions and intentions at non-towered airports",
+   "Contacting flight service for weather",
+   "Talking to the tower at Class B airports"
+  ],
+  "c": 0,
+  "x": "The Common Traffic Advisory Frequency is where pilots broadcast position and intentions at airports without an operating tower.",
+  "r": "Aeronautical Information Manual 4-1-9",
+  "fig": null
+ },
+ {
+  "id": "a16",
+  "a": "AIR",
+  "q": "Runway 27 is aligned with a heading of about:",
+  "o": [
+   "270° magnetic",
+   "027° magnetic",
+   "270° true"
+  ],
+  "c": 0,
+  "x": "Runway numbers are the magnetic heading rounded to the nearest 10°, with the last zero dropped.",
+  "r": "Aeronautical Information Manual 2-3-3",
+  "fig": null
+ },
+ {
+  "id": "a17",
+  "a": "AIR",
+  "q": "Unless otherwise marked, airport traffic patterns use:",
+  "o": [
+   "Left turns",
+   "Right turns",
+   "Whichever way the wind blows"
+  ],
+  "c": 0,
+  "x": "Standard traffic patterns are flown with left turns unless the chart or airport shows otherwise.",
+  "r": "Aeronautical Information Manual 4-3-3",
+  "fig": null
+ },
+ {
+  "id": "a18",
+  "a": "AIR",
+  "q": "Class D airspace normally extends from the surface to about:",
+  "o": [
+   "2,500 ft above the airport elevation",
+   "4,000 ft above the airport elevation",
+   "1,200 ft AGL"
+  ],
+  "c": 0,
+  "x": "Class D usually reaches up to 2,500 feet above airport elevation, charted in MSL.",
+  "r": "Aeronautical Information Manual 3-2-5",
+  "fig": null
+ },
+ {
+  "id": "a19",
+  "a": "AIR",
+  "q": "On a UAS facility map, the number in each grid square shows:",
+  "o": [
+   "The maximum altitude in ft AGL that can be authorized there",
+   "The ceiling of Class G airspace",
+   "The distance to the nearest airport"
+  ],
+  "c": 0,
+  "x": "Facility map grids show the highest altitude LAANC or DroneZone can typically approve in that square.",
+  "r": "FAA UAS facility maps",
+  "fig": null
+ },
+ {
+  "id": "a20",
+  "a": "AIR",
+  "q": "How do you find temporary flight restrictions before a flight?",
+  "o": [
+   "Check NOTAMs",
+   "Check the sectional chart only",
+   "Call the nearest airport manager"
+  ],
+  "c": 0,
+  "x": "TFRs are issued by NOTAM, so check NOTAMs as part of every preflight.",
+  "r": "Aeronautical Information Manual 3-5-3",
+  "fig": null
+ },
+ {
+  "id": "w1",
+  "a": "WX",
+  "q": "A METAR reports FEW008 BKN015 OVC025. What is the ceiling?",
+  "o": [
+   "1,500 ft AGL",
+   "800 ft AGL",
+   "2,500 ft AGL"
+  ],
+  "c": 0,
+  "x": "The ceiling is the lowest broken (BKN) or overcast (OVC) layer. Heights are in hundreds of feet AGL.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w2",
+  "a": "WX",
+  "q": "A METAR shows 27015G25KT. What does it mean?",
+  "o": [
+   "Wind from 270° at 15 knots, gusting to 25 knots",
+   "Wind toward 270° at 15 knots, gusting to 25 mph",
+   "Wind from 270° at 25 knots, gusting to 15 knots"
+  ],
+  "c": 0,
+  "x": "Direction is where the wind blows from, in degrees true, then speed and gusts in knots.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w3",
+  "a": "WX",
+  "q": "What time zone do METARs and TAFs use?",
+  "o": [
+   "UTC (Zulu)",
+   "Local time",
+   "Eastern time"
+  ],
+  "c": 0,
+  "x": "All aviation weather reports and forecasts use Coordinated Universal Time.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w4",
+  "a": "WX",
+  "q": "The temperature is 12°C and the dew point is 11°C. What should you expect?",
+  "o": [
+   "Fog or low clouds are likely",
+   "Clear skies and strong winds",
+   "Thunderstorms are certain"
+  ],
+  "c": 0,
+  "x": "When the temperature/dew point spread is small, the air is near saturation, so fog and low clouds form easily.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w5",
+  "a": "WX",
+  "q": "Which conditions raise density altitude?",
+  "o": [
+   "High temperature, high elevation, high humidity",
+   "Low temperature, low elevation, dry air",
+   "Clear skies and low wind"
+  ],
+  "c": 0,
+  "x": "Hot, high and humid all lower air density, which raises density altitude and cuts performance.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w6",
+  "a": "WX",
+  "q": "Which thunderstorm stage has both updrafts and downdrafts?",
+  "o": [
+   "Mature",
+   "Cumulus",
+   "Dissipating"
+  ],
+  "c": 0,
+  "x": "Rain starting at the surface marks the mature stage, with strong updrafts and downdrafts side by side.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w7",
+  "a": "WX",
+  "q": "Which is typical of stable air?",
+  "o": [
+   "Stratiform clouds and smooth air",
+   "Cumuliform clouds and turbulence",
+   "Excellent visibility and showers"
+  ],
+  "c": 0,
+  "x": "Stable air brings layered clouds, smooth air, steady precipitation, and fair to poor visibility.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w8",
+  "a": "WX",
+  "q": "Which is typical of unstable air?",
+  "o": [
+   "Cumuliform clouds, turbulence and good visibility",
+   "Stratiform clouds and steady drizzle",
+   "Smooth air and haze"
+  ],
+  "c": 0,
+  "x": "Unstable air builds cumulus clouds, turbulence, showery precipitation and generally good visibility.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w9",
+  "a": "WX",
+  "q": "A TAF forecasts weather for:",
+  "o": [
+   "The area within 5 statute miles of an airport",
+   "An entire state",
+   "Winds aloft along a route"
+  ],
+  "c": 0,
+  "x": "A Terminal Aerodrome Forecast covers 5 statute miles from the center of an airport's runway complex.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w10",
+  "a": "WX",
+  "q": "How does frost on propellers or wings affect flight?",
+  "o": [
+   "It disrupts airflow, cutting lift and raising drag",
+   "It has no effect on small UA",
+   "It improves lift by smoothing the surface"
+  ],
+  "c": 0,
+  "x": "Even a thin layer of frost roughens the surface, reducing lift and increasing drag. Remove it before flight.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w11",
+  "a": "WX",
+  "q": "Wind flowing around large buildings tends to cause:",
+  "o": [
+   "Mechanical turbulence on the downwind side",
+   "Perfectly smooth air",
+   "Stronger lift directly above the roof"
+  ],
+  "c": 0,
+  "x": "Obstructions break up airflow into eddies, so expect turbulence downwind of buildings, trees and terrain.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l1",
+  "a": "LP",
+  "q": "In a level 60° banked turn, what is the load factor?",
+  "o": [
+   "2 G",
+   "1.5 G",
+   "3 G"
+  ],
+  "c": 0,
+  "x": "At 60° of bank in level flight the load factor is 2 G, so the structure carries twice its weight.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l2",
+  "a": "LP",
+  "q": "As load factor increases, stall speed:",
+  "o": [
+   "Increases",
+   "Decreases",
+   "Stays the same"
+  ],
+  "c": 0,
+  "x": "Stall speed rises with the square root of the load factor, so steep turns stall at higher speeds.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l3",
+  "a": "LP",
+  "q": "A center of gravity too far aft makes the aircraft:",
+  "o": [
+   "Less stable and harder to recover from a stall",
+   "More stable and slower",
+   "Unaffected, as long as total weight is legal"
+  ],
+  "c": 0,
+  "x": "An aft CG reduces longitudinal stability and can make stall recovery difficult.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l4",
+  "a": "LP",
+  "q": "What happens if you exceed a drone's maximum weight?",
+  "o": [
+   "Performance suffers: less climb, less control, shorter battery life",
+   "Nothing, as long as it can take off",
+   "It only matters at night"
+  ],
+  "c": 0,
+  "x": "Overloading increases power demand and reduces climb, maneuverability and endurance.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "l5",
+  "a": "LP",
+  "q": "On a hot day at a high-elevation site, expect your drone to:",
+  "o": [
+   "Climb more slowly and drain the battery faster",
+   "Perform better than at sea level",
+   "Fly the same as always"
+  ],
+  "c": 0,
+  "x": "High density altitude means thinner air, so rotors work harder for the same lift.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o1",
+  "a": "OPS",
+  "q": "What does the IMSAFE checklist assess?",
+  "o": [
+   "Illness, Medication, Stress, Alcohol, Fatigue, Emotion",
+   "Instruments, Maps, Signals, Airspace, Fuel, Engine",
+   "Inspection, Maintenance, Software, Airframe, Firmware, Electrics"
+  ],
+  "c": 0,
+  "x": "IMSAFE is a personal fitness check before every flight.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o2",
+  "a": "OPS",
+  "q": "\"It won't happen to me\" is which hazardous attitude?",
+  "o": [
+   "Invulnerability",
+   "Macho",
+   "Resignation"
+  ],
+  "c": 0,
+  "x": "The antidote to invulnerability is: It could happen to me.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o3",
+  "a": "OPS",
+  "q": "What is the antidote to the anti-authority attitude?",
+  "o": [
+   "Follow the rules. They are usually right.",
+   "Not so fast. Think first.",
+   "Taking chances is foolish."
+  ],
+  "c": 0,
+  "x": "Anti-authority (\"Don't tell me\") is countered by following the rules.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o4",
+  "a": "OPS",
+  "q": "What is the antidote to impulsivity?",
+  "o": [
+   "Not so fast. Think first.",
+   "I'm not helpless.",
+   "It could happen to me."
+  ],
+  "c": 0,
+  "x": "Impulsivity (\"Do it quickly\") is countered by slowing down and thinking first.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o5",
+  "a": "OPS",
+  "q": "In the PAVE checklist, what does the E stand for?",
+  "o": [
+   "External pressures",
+   "Engine",
+   "Emergency equipment"
+  ],
+  "c": 0,
+  "x": "PAVE: Pilot, Aircraft, enVironment, External pressures.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o6",
+  "a": "OPS",
+  "q": "What is the best way to scan for other aircraft?",
+  "o": [
+   "Short, regular eye movements, about 10° at a time, pausing about 1 second each",
+   "One slow continuous sweep of the sky",
+   "Staring at one point and relying on peripheral vision"
+  ],
+  "c": 0,
+  "x": "Your eyes focus only in a narrow central field, so move them in small steps and pause on each sector.",
+  "r": "Aeronautical Information Manual 8-1-6",
+  "fig": null
+ },
+ {
+  "id": "o7",
+  "a": "OPS",
+  "q": "Your lithium battery is swollen. What should you do?",
+  "o": [
+   "Stop using it and dispose of it properly",
+   "Use it for short flights only",
+   "Charge it fully to reshape the cells"
+  ],
+  "c": 0,
+  "x": "Swelling signals internal damage and a fire risk. Retire the battery.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o8",
+  "a": "OPS",
+  "q": "Why should you know your drone's lost-link procedure before flight?",
+  "o": [
+   "So you can predict what it does, such as returning home, if the control link fails",
+   "It is only needed for night flights",
+   "It replaces the need for a preflight check"
+  ],
+  "c": 0,
+  "x": "Knowing whether it hovers, lands or returns home lets you plan a safe return path and altitude.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o9",
+  "a": "OPS",
+  "q": "An aircraft shows no apparent movement relative to you. What does that suggest?",
+  "o": [
+   "It is likely on a collision course",
+   "It is flying away from you",
+   "It is flying parallel at the same speed, so it is safe"
+  ],
+  "c": 0,
+  "x": "Objects on a collision course often appear motionless while growing larger. Act early.",
+  "r": "Aeronautical Information Manual 8-1-8",
+  "fig": null
+ },
+ {
+  "id": "o10",
+  "a": "OPS",
+  "q": "How do pilots say the number 9 on the radio?",
+  "o": [
+   "Niner",
+   "Nine",
+   "Nein"
+  ],
+  "c": 0,
+  "x": "\"Niner\" avoids confusion with \"five\" on a noisy frequency.",
+  "r": "Aeronautical Information Manual, ch. 4",
+  "fig": null
+ },
+ {
+  "id": "o11",
+  "a": "OPS",
+  "q": "Crew Resource Management (CRM) means:",
+  "o": [
+   "Using all available resources, including your crew, to fly safely",
+   "Managing the drone's battery packs",
+   "Scheduling crews for paid jobs"
+  ],
+  "c": 0,
+  "x": "CRM is the effective use of people, equipment and information to improve decisions.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o12",
+  "a": "OPS",
+  "q": "You took a medication with a drowsiness warning. What should you do?",
+  "o": [
+   "Don't fly until its effects have worn off",
+   "Fly, but only for short flights",
+   "Fly, with a visual observer watching"
+  ],
+  "c": 0,
+  "x": "Part 107 prohibits flying while using any drug that affects your faculties in a way contrary to safety.",
+  "r": "14 CFR 107.27, 91.17",
+  "fig": null
+ },
+ {
+  "id": "r31",
+  "a": "REG",
+  "q": "Can someone without a remote pilot certificate fly your drone for a Part 107 job?",
+  "o": [
+   "Yes, under the direct supervision of a remote PIC who can immediately take control",
+   "No, never",
+   "Yes, if they hold a driver's license"
+  ],
+  "c": 0,
+  "x": "An uncertificated person may manipulate the controls only under direct supervision of a remote PIC able to take over immediately.",
+  "r": "14 CFR 107.12",
+  "fig": null
+ },
+ {
+  "id": "r32",
+  "a": "REG",
+  "q": "You fail the knowledge test. When can you retake it?",
+  "o": [
+   "After 14 calendar days",
+   "The next day",
+   "After 30 calendar days"
+  ],
+  "c": 0,
+  "x": "An applicant who fails may not retake the knowledge test for 14 calendar days.",
+  "r": "14 CFR 107.71",
+  "fig": null
+ },
+ {
+  "id": "r33",
+  "a": "REG",
+  "q": "Which aid may you use to keep visual line of sight?",
+  "o": [
+   "Corrective glasses or contacts",
+   "Binoculars",
+   "An FPV camera feed"
+  ],
+  "c": 0,
+  "x": "VLOS must be kept with vision unaided by any device other than corrective lenses.",
+  "r": "14 CFR 107.31",
+  "fig": null
+ },
+ {
+  "id": "r34",
+  "a": "REG",
+  "q": "You fly with FPV goggles on. How can the flight stay legal?",
+  "o": [
+   "A visual observer keeps the drone in visual line of sight",
+   "It can't; FPV is banned",
+   "Only if you fly below 100 ft"
+  ],
+  "c": 0,
+  "x": "If the remote PIC can't see the aircraft, a visual observer must maintain VLOS and communicate with the crew.",
+  "r": "14 CFR 107.31, 107.33",
+  "fig": null
+ },
+ {
+  "id": "r35",
+  "a": "REG",
+  "q": "Do you need an FAA medical certificate to fly under Part 107?",
+  "o": [
+   "No, but you may not fly with a condition that interferes with safe operation",
+   "Yes, a third-class medical",
+   "Yes, a basic medical exam every 2 years"
+  ],
+  "c": 0,
+  "x": "No medical certificate is required, but you must not act as PIC if you know of a condition that would interfere with safe flight.",
+  "r": "14 CFR 107.17",
+  "fig": null
+ },
+ {
+  "id": "r36",
+  "a": "REG",
+  "q": "Which operations near an airport are prohibited?",
+  "o": [
+   "Any operation that interferes with traffic patterns or airport operations",
+   "Any flight within 5 miles of an airport",
+   "Flights below 200 ft near a heliport"
+  ],
+  "c": 0,
+  "x": "You must not interfere with operations and traffic patterns at any airport, heliport or seaplane base.",
+  "r": "14 CFR 107.43",
+  "fig": null
+ },
+ {
+  "id": "r37",
+  "a": "REG",
+  "q": "When may you fly in a restricted area?",
+  "o": [
+   "Only with permission from the using or controlling agency",
+   "Any time below 400 ft",
+   "Never, even with permission"
+  ],
+  "c": 0,
+  "x": "Prohibited and restricted areas are off-limits unless you have permission from the using or controlling agency.",
+  "r": "14 CFR 107.45",
+  "fig": null
+ },
+ {
+  "id": "r38",
+  "a": "REG",
+  "q": "Which rule covers flying in a way that endangers people?",
+  "o": [
+   "No careless or reckless operation",
+   "It's allowed if you have insurance",
+   "It's allowed outside cities"
+  ],
+  "c": 0,
+  "x": "No person may operate a small UAS in a careless or reckless manner that endangers life or property.",
+  "r": "14 CFR 107.23(a)",
+  "fig": null
+ },
+ {
+  "id": "r39",
+  "a": "REG",
+  "q": "A drug conviction can lead to:",
+  "o": [
+   "Denial of a certificate application for up to 1 year after the conviction",
+   "A permanent ban from Part 107",
+   "No effect on drone certificates"
+  ],
+  "c": 0,
+  "x": "A drug-related conviction is grounds to deny an application for up to 1 year, or to suspend or revoke a certificate.",
+  "r": "14 CFR 107.57",
+  "fig": null
+ },
+ {
+  "id": "r40",
+  "a": "REG",
+  "q": "After passing the knowledge test, where do you apply for your certificate?",
+  "o": [
+   "IACRA",
+   "LAANC",
+   "DroneZone registration"
+  ],
+  "c": 0,
+  "x": "Apply for the remote pilot certificate through IACRA using your knowledge test ID.",
+  "r": "FAA Remote Pilot certification process",
+  "fig": null
+ },
+ {
+  "id": "r41",
+  "a": "REG",
+  "q": "What score do you need to pass the Part 107 knowledge test?",
+  "o": [
+   "70%",
+   "80%",
+   "65%"
+  ],
+  "c": 0,
+  "x": "The minimum passing score is 70%.",
+  "r": "FAA knowledge test guide",
+  "fig": null
+ },
+ {
+  "id": "r42",
+  "a": "REG",
+  "q": "A drone using a Remote ID broadcast module must be flown:",
+  "o": [
+   "Within visual line of sight",
+   "Only below 100 ft",
+   "Only in a FRIA"
+  ],
+  "c": 0,
+  "x": "Broadcast-module operations must stay within visual line of sight of the operator.",
+  "r": "14 CFR Part 89",
+  "fig": null
+ },
+ {
+  "id": "r43",
+  "a": "REG",
+  "q": "What is a FAA-Recognized Identification Area (FRIA)?",
+  "o": [
+   "A place where drones without Remote ID may fly, within visual line of sight",
+   "A no-fly zone around stadiums",
+   "An area reserved for Category 4 drones"
+  ],
+  "c": 0,
+  "x": "FRIAs are sites, often run by community groups or schools, where non-Remote ID drones may fly within VLOS.",
+  "r": "14 CFR Part 89",
+  "fig": null
+ },
+ {
+  "id": "r44",
+  "a": "REG",
+  "q": "Category 2 operations over people require:",
+  "o": [
+   "A drone with an FAA-accepted means of compliance and a declaration of compliance",
+   "Only prop guards",
+   "A Part 61 pilot certificate"
+  ],
+  "c": 0,
+  "x": "Category 2 and 3 aircraft must meet injury standards through an FAA-accepted means of compliance and be declared compliant.",
+  "r": "14 CFR 107.115",
+  "fig": null
+ },
+ {
+  "id": "r45",
+  "a": "REG",
+  "q": "Category 4 operations over people require:",
+  "o": [
+   "An airworthiness certificate for the aircraft",
+   "A weight under 0.55 lb",
+   "A waiver for every flight"
+  ],
+  "c": 0,
+  "x": "Category 4 aircraft must have an airworthiness certificate issued under Part 21.",
+  "r": "14 CFR 107.140",
+  "fig": null
+ },
+ {
+  "id": "r46",
+  "a": "REG",
+  "q": "Which flights are not covered by Part 107?",
+  "o": [
+   "Purely recreational flights under the recreational exception",
+   "Paid real estate photos",
+   "Roof inspections for a client"
+  ],
+  "c": 0,
+  "x": "Recreational flyers can fly under 49 U.S.C. 44809 instead of Part 107.",
+  "r": "14 CFR 107.1",
+  "fig": null
+ },
+ {
+  "id": "r47",
+  "a": "REG",
+  "q": "Before each flight, who must be briefed on the operation?",
+  "o": [
+   "All crew members, on conditions, procedures and hazards",
+   "Only the property owner",
+   "Nobody, if you fly alone"
+  ],
+  "c": 0,
+  "x": "The remote PIC must ensure all crew members know the operating conditions, emergency procedures, roles and hazards.",
+  "r": "14 CFR 107.49",
+  "fig": null
+ },
+ {
+  "id": "r48",
+  "a": "REG",
+  "q": "How must a visual observer and remote PIC work together?",
+  "o": [
+   "They must be able to communicate effectively at all times",
+   "Only by radio",
+   "The observer needs a certificate too"
+  ],
+  "c": 0,
+  "x": "The remote PIC, the person on the controls and the visual observer must maintain effective communication.",
+  "r": "14 CFR 107.33",
+  "fig": null
+ },
+ {
+  "id": "a21",
+  "a": "AIR",
+  "q": "Class A airspace begins at:",
+  "o": [
+   "18,000 ft MSL",
+   "14,500 ft MSL",
+   "10,000 ft MSL"
+  ],
+  "c": 0,
+  "x": "Class A runs from 18,000 ft MSL up to FL600.",
+  "r": "Aeronautical Information Manual 3-2-2",
+  "fig": null
+ },
+ {
+  "id": "a22",
+  "a": "AIR",
+  "q": "Class C airspace typically extends from the surface to about:",
+  "o": [
+   "4,000 ft above airport elevation",
+   "2,500 ft above airport elevation",
+   "10,000 ft MSL"
+  ],
+  "c": 0,
+  "x": "Class C usually has a 5 NM surface area up to 4,000 ft above the airport, with a 10 NM shelf above it.",
+  "r": "Aeronautical Information Manual 3-2-4",
+  "fig": null
+ },
+ {
+  "id": "a23",
+  "a": "AIR",
+  "q": "Class B airspace usually tops out at about:",
+  "o": [
+   "10,000 ft MSL",
+   "4,000 ft AGL",
+   "18,000 ft MSL"
+  ],
+  "c": 0,
+  "x": "Class B is shaped like an upside-down wedding cake, generally from the surface to 10,000 ft MSL.",
+  "r": "Aeronautical Information Manual 3-2-3",
+  "fig": null
+ },
+ {
+  "id": "a24",
+  "a": "AIR",
+  "q": "On a sectional chart, blue hatched borders mark:",
+  "o": [
+   "Prohibited, restricted and warning areas",
+   "Military Operations Areas",
+   "Class E airspace"
+  ],
+  "c": 0,
+  "x": "Prohibited, restricted and warning areas use blue hatching. MOAs and alert areas use magenta hatching.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a25",
+  "a": "AIR",
+  "q": "An alert area on a sectional means:",
+  "o": [
+   "High volume of pilot training or unusual aerial activity",
+   "Flight is prohibited",
+   "Weather alerts are in effect"
+  ],
+  "c": 0,
+  "x": "Alert areas warn of heavy training or unusual activity. All pilots share responsibility for avoiding collisions.",
+  "r": "Aeronautical Information Manual 3-4-6",
+  "fig": null
+ },
+ {
+  "id": "a26",
+  "a": "AIR",
+  "q": "A warning area is:",
+  "o": [
+   "Airspace starting 3 NM offshore with hazardous activity",
+   "A restricted area over a city",
+   "A TFR for wildfires"
+  ],
+  "c": 0,
+  "x": "Warning areas extend from 3 NM outward from the US coast and may contain hazards to non-participating aircraft.",
+  "r": "Aeronautical Information Manual 3-4-4",
+  "fig": null
+ },
+ {
+  "id": "a27",
+  "a": "AIR",
+  "q": "Pilots are asked to voluntarily avoid which area?",
+  "o": [
+   "National Security Areas",
+   "Class G airspace",
+   "Victor airways"
+  ],
+  "c": 0,
+  "x": "National Security Areas ask pilots to voluntarily avoid them. They can become mandatory via a TFR.",
+  "r": "Aeronautical Information Manual 3-5-7",
+  "fig": null
+ },
+ {
+  "id": "a28",
+  "a": "AIR",
+  "q": "Around a major stadium event, drones are restricted:",
+  "o": [
+   "Within 3 NM, below 3,000 ft AGL, from 1 hour before to 1 hour after",
+   "Within 1 NM, during the game only",
+   "Within 10 NM, all day"
+  ],
+  "c": 0,
+  "x": "Stadium TFRs cover 3 NM and up to 3,000 ft AGL around qualifying events, 1 hour before through 1 hour after.",
+  "r": "FAA FDC NOTAM 4/3621",
+  "fig": null
+ },
+ {
+  "id": "a29",
+  "a": "AIR",
+  "q": "A rotating beacon flashing white and green marks:",
+  "o": [
+   "A lighted civilian land airport",
+   "A military airport",
+   "A heliport"
+  ],
+  "c": 0,
+  "x": "Alternating white and green identifies a civilian land airport. Military beacons show two quick white flashes between greens.",
+  "r": "Aeronautical Information Manual 2-1-9",
+  "fig": null
+ },
+ {
+  "id": "a30",
+  "a": "AIR",
+  "q": "A towered airport's beacon is on in daylight. That may mean:",
+  "o": [
+   "Ceiling below 1,000 ft or visibility below 3 miles",
+   "The tower is closed",
+   "A drone TFR is active"
+  ],
+  "c": 0,
+  "x": "In controlled airspace, a daytime beacon can indicate weather below basic VFR minimums.",
+  "r": "Aeronautical Information Manual 2-1-9",
+  "fig": null
+ },
+ {
+  "id": "a31",
+  "a": "AIR",
+  "q": "How do you read a wind sock?",
+  "o": [
+   "The wind blows into the large open end, toward the narrow end",
+   "The narrow end points into the wind",
+   "It points toward the active runway"
+  ],
+  "c": 0,
+  "x": "The sock fills from the wind and streams downwind, so the large end faces the wind.",
+  "r": "Aeronautical Information Manual 4-3-4",
+  "fig": null
+ },
+ {
+  "id": "a32",
+  "a": "AIR",
+  "q": "In a traffic pattern, the downwind leg is flown:",
+  "o": [
+   "Parallel to the runway, opposite the landing direction",
+   "Straight toward the runway end",
+   "Perpendicular to the runway"
+  ],
+  "c": 0,
+  "x": "Downwind runs parallel to the landing runway in the opposite direction, then turns to base and final.",
+  "r": "Aeronautical Information Manual 4-3-3",
+  "fig": null
+ },
+ {
+  "id": "a33",
+  "a": "AIR",
+  "q": "At runway hold-short markings, aircraft stop on which side?",
+  "o": [
+   "The side with the solid lines",
+   "The side with the dashed lines",
+   "Either side"
+  ],
+  "c": 0,
+  "x": "The two solid lines face the taxiway: hold short of them until cleared. The dashed side faces the runway.",
+  "r": "Aeronautical Information Manual 2-3-5",
+  "fig": null
+ },
+ {
+  "id": "a34",
+  "a": "AIR",
+  "q": "Airport data on a sectional reads 1234 L 72. What does 72 mean?",
+  "o": [
+   "The longest runway is about 7,200 ft",
+   "The CTAF is 122.72",
+   "The pattern altitude is 720 ft"
+  ],
+  "c": 0,
+  "x": "Airport data shows elevation (MSL), lighting (L) and the longest runway length in hundreds of feet.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a35",
+  "a": "AIR",
+  "q": "\"RP 23\" in an airport's chart data means:",
+  "o": [
+   "Right traffic pattern for runway 23",
+   "Runway 23 is private",
+   "Radio frequency 123.0"
+  ],
+  "c": 0,
+  "x": "RP means right-hand traffic for the listed runway, instead of the standard left pattern.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a36",
+  "a": "AIR",
+  "q": "The large number in each quadrant of a sectional (the MEF) shows:",
+  "o": [
+   "The highest elevation in the quadrant, in thousands and hundreds of feet MSL",
+   "The Class E floor",
+   "The distance to the nearest VOR"
+  ],
+  "c": 0,
+  "x": "The Maximum Elevation Figure covers the highest terrain or obstruction in that quadrant, in feet MSL.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a37",
+  "a": "AIR",
+  "q": "A dashed magenta line labeled 12°E on a sectional shows:",
+  "o": [
+   "Magnetic variation (an isogonic line)",
+   "A Class E boundary",
+   "A military training route"
+  ],
+  "c": 0,
+  "x": "Isogonic lines connect points of equal magnetic variation.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a38",
+  "a": "AIR",
+  "q": "What is the scale of a sectional chart?",
+  "o": [
+   "1:500,000",
+   "1:250,000",
+   "1:1,000,000"
+  ],
+  "c": 0,
+  "x": "Sectionals use 1:500,000, about 6.86 NM per inch.",
+  "r": "FAA Aeronautical Chart Users' Guide",
+  "fig": null
+ },
+ {
+  "id": "a39",
+  "a": "AIR",
+  "q": "Victor airways are Class E airspace that normally begins at:",
+  "o": [
+   "1,200 ft AGL",
+   "The surface",
+   "700 ft AGL"
+  ],
+  "c": 0,
+  "x": "Federal airways are Class E from 1,200 ft AGL, extending 4 NM each side of the centerline.",
+  "r": "Aeronautical Information Manual 3-2-6",
+  "fig": null
+ },
+ {
+  "id": "a40",
+  "a": "AIR",
+  "q": "Who provides LAANC authorizations to drone pilots?",
+  "o": [
+   "FAA-approved UAS Service Suppliers through their apps",
+   "The local police department",
+   "The airport manager by phone"
+  ],
+  "c": 0,
+  "x": "LAANC requests go through FAA-approved UAS Service Suppliers, such as several popular flight apps.",
+  "r": "FAA LAANC program",
+  "fig": null
+ },
+ {
+  "id": "a41",
+  "a": "AIR",
+  "q": "An authorization request that LAANC can't handle goes through:",
+  "o": [
+   "FAA DroneZone",
+   "IACRA",
+   "The nearest flight service station"
+  ],
+  "c": 0,
+  "x": "Requests above facility map altitudes or outside LAANC coverage are filed in FAA DroneZone.",
+  "r": "FAA DroneZone",
+  "fig": null
+ },
+ {
+  "id": "a42",
+  "a": "AIR",
+  "q": "1 degree of latitude equals how many minutes?",
+  "o": [
+   "60",
+   "100",
+   "360"
+  ],
+  "c": 0,
+  "x": "Each degree splits into 60 minutes, and each minute into 60 seconds.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w12",
+  "a": "WX",
+  "q": "Standard sea-level conditions are:",
+  "o": [
+   "15°C and 29.92 inHg",
+   "0°C and 30.00 inHg",
+   "20°C and 29.92 inHg"
+  ],
+  "c": 0,
+  "x": "The standard atmosphere at sea level is 15°C (59°F) and 29.92 inches of mercury.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w13",
+  "a": "WX",
+  "q": "The standard temperature lapse rate is about:",
+  "o": [
+   "2°C per 1,000 ft",
+   "5°C per 1,000 ft",
+   "1°C per 100 ft"
+  ],
+  "c": 0,
+  "x": "In the standard atmosphere, temperature drops about 2°C per 1,000 feet of climb.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w14",
+  "a": "WX",
+  "q": "What weather usually comes with a cold front?",
+  "o": [
+   "A narrow band of showers, thunderstorms and gusty winds",
+   "Wide areas of steady drizzle",
+   "Calm winds and fog"
+  ],
+  "c": 0,
+  "x": "Cold fronts lift warm air sharply, so weather is intense but passes quickly.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w15",
+  "a": "WX",
+  "q": "What weather usually comes with a warm front?",
+  "o": [
+   "Widespread layered clouds and steady precipitation",
+   "Brief, violent thunderstorms only",
+   "Clear skies and strong gusts"
+  ],
+  "c": 0,
+  "x": "Warm air rides gently over cold air, spreading stratiform clouds and steady rain over a wide area.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w16",
+  "a": "WX",
+  "q": "Radiation fog is most likely:",
+  "o": [
+   "On clear, calm, humid nights over land",
+   "On windy afternoons",
+   "Over warm water in winter"
+  ],
+  "c": 0,
+  "x": "The ground cools quickly under clear skies, chilling the air above it to its dew point.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w17",
+  "a": "WX",
+  "q": "Advection fog forms when:",
+  "o": [
+   "Moist air moves over a colder surface, often along coasts",
+   "The sun heats the ground",
+   "Air rises up a mountain slope and warms"
+  ],
+  "c": 0,
+  "x": "Advection fog is common along coastlines and can form even with wind.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w18",
+  "a": "WX",
+  "q": "A sea breeze blows:",
+  "o": [
+   "From the sea toward land during the day",
+   "From land toward the sea during the day",
+   "Only at night"
+  ],
+  "c": 0,
+  "x": "Land heats faster than water by day, so cooler sea air flows inland.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w19",
+  "a": "WX",
+  "q": "Microburst downdrafts can reach:",
+  "o": [
+   "About 6,000 ft per minute",
+   "About 600 ft per minute",
+   "About 60 ft per minute"
+  ],
+  "c": 0,
+  "x": "Microbursts are short-lived but can produce downdrafts around 6,000 fpm, far beyond a drone's climb rate.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w20",
+  "a": "WX",
+  "q": "Which three things does a thunderstorm need?",
+  "o": [
+   "Moisture, unstable air and a lifting force",
+   "Cold air, wind and sunshine",
+   "High pressure, dry air and calm winds"
+  ],
+  "c": 0,
+  "x": "Thunderstorms form with sufficient water vapor, an unstable lapse rate and an initial lift.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w21",
+  "a": "WX",
+  "q": "A squall line is:",
+  "o": [
+   "A non-frontal band of thunderstorms, often ahead of a cold front",
+   "A line of fog along the coast",
+   "A boundary of Class D airspace"
+  ],
+  "c": 0,
+  "x": "Squall lines bring some of the most intense non-frontal weather, including severe turbulence.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w22",
+  "a": "WX",
+  "q": "A temperature inversion often brings:",
+  "o": [
+   "Smooth air with poor visibility near the surface",
+   "Strong turbulence and towering clouds",
+   "Heavy hail"
+  ],
+  "c": 0,
+  "x": "Warmer air above traps haze, smoke and fog in the cool layer below.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w23",
+  "a": "WX",
+  "q": "In a METAR, +TSRA means:",
+  "o": [
+   "Thunderstorm with heavy rain",
+   "Light rain showers",
+   "Tornado with sleet"
+  ],
+  "c": 0,
+  "x": "+ is heavy, TS is thunderstorm and RA is rain.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w24",
+  "a": "WX",
+  "q": "In a METAR, BR stands for:",
+  "o": [
+   "Mist",
+   "Blowing rain",
+   "Broken clouds"
+  ],
+  "c": 0,
+  "x": "BR is mist (from French brume). FG is fog and HZ is haze.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w25",
+  "a": "WX",
+  "q": "A METAR reports VV004. What is the ceiling?",
+  "o": [
+   "400 ft, an indefinite ceiling",
+   "4,000 ft",
+   "There is no ceiling"
+  ],
+  "c": 0,
+  "x": "Vertical visibility into an obscuration counts as an indefinite ceiling at that height.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w26",
+  "a": "WX",
+  "q": "A METAR labeled SPECI is:",
+  "o": [
+   "An unscheduled special report after a significant change",
+   "A forecast",
+   "A pilot report"
+  ],
+  "c": 0,
+  "x": "SPECIs are issued between routine hourly reports when weather changes significantly.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w27",
+  "a": "WX",
+  "q": "AUTO in a METAR means:",
+  "o": [
+   "The report came from an automated station with no human input",
+   "Winds are variable",
+   "Conditions are improving automatically"
+  ],
+  "c": 0,
+  "x": "AUTO marks a fully automated observation.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w28",
+  "a": "WX",
+  "q": "In a TAF, FM1500 means:",
+  "o": [
+   "From 1500Z, a new set of conditions begins",
+   "Fog moving in at 1500Z",
+   "Forecast valid for 15 hours"
+  ],
+  "c": 0,
+  "x": "FM marks a rapid, lasting change starting at the given UTC time.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w29",
+  "a": "WX",
+  "q": "In a TAF, TEMPO means:",
+  "o": [
+   "Temporary changes lasting less than an hour at a time",
+   "A permanent change",
+   "Temperature forecast"
+  ],
+  "c": 0,
+  "x": "TEMPO conditions are expected for under an hour at a time and less than half the period in total.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w30",
+  "a": "WX",
+  "q": "In a TAF, PROB30 means:",
+  "o": [
+   "A 30% chance of the listed conditions",
+   "Conditions for the next 30 minutes",
+   "Visibility of 3 miles"
+  ],
+  "c": 0,
+  "x": "PROB30 gives a 30% probability of thunderstorms or precipitation in that window.",
+  "r": "Aviation Weather Handbook (FAA-H-8083-28)",
+  "fig": null
+ },
+ {
+  "id": "w31",
+  "a": "WX",
+  "q": "Which cloud is the most dangerous to fly near?",
+  "o": [
+   "Cumulonimbus",
+   "Cirrus",
+   "Stratus"
+  ],
+  "c": 0,
+  "x": "Cumulonimbus clouds bring thunderstorms, hail, lightning and extreme turbulence.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w32",
+  "a": "WX",
+  "q": "Lens-shaped clouds over mountains (lenticular) indicate:",
+  "o": [
+   "Mountain wave turbulence",
+   "Calm, stable air everywhere",
+   "Approaching fog"
+  ],
+  "c": 0,
+  "x": "Standing lenticular clouds mark strong winds flowing over terrain, with turbulence nearby.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w33",
+  "a": "WX",
+  "q": "Dew point is:",
+  "o": [
+   "The temperature air must cool to for saturation",
+   "The ground temperature at sunrise",
+   "The temperature at which frost melts"
+  ],
+  "c": 0,
+  "x": "When air cools to its dew point, water vapor condenses into clouds, fog or dew.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w34",
+  "a": "WX",
+  "q": "In the Northern Hemisphere, air around a high-pressure system flows:",
+  "o": [
+   "Clockwise and outward, usually with fair weather",
+   "Counterclockwise and inward, usually with storms",
+   "Straight north"
+  ],
+  "c": 0,
+  "x": "Highs bring descending, diverging air and generally good weather. Lows are the reverse.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "w35",
+  "a": "WX",
+  "q": "Hail can be encountered:",
+  "o": [
+   "Miles away from a thunderstorm, even in clear air",
+   "Only directly under the storm",
+   "Only in winter"
+  ],
+  "c": 0,
+  "x": "Hail can be thrown out from a storm's anvil and fall well away from the core.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l6",
+  "a": "LP",
+  "q": "In a level 45° banked turn, the load factor is about:",
+  "o": [
+   "1.41 G",
+   "1.15 G",
+   "2 G"
+  ],
+  "c": 0,
+  "x": "Load factor is 1 ÷ cos(bank): about 1.41 G at 45°.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l7",
+  "a": "LP",
+  "q": "A stall happens when:",
+  "o": [
+   "The wing or rotor exceeds its critical angle of attack",
+   "Airspeed drops below 50 knots",
+   "The battery hits 20%"
+  ],
+  "c": 0,
+  "x": "A stall depends on angle of attack, not a fixed speed.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l8",
+  "a": "LP",
+  "q": "Which are the four forces acting in flight?",
+  "o": [
+   "Lift, weight, thrust and drag",
+   "Lift, gravity, speed and torque",
+   "Thrust, power, weight and wind"
+  ],
+  "c": 0,
+  "x": "Lift opposes weight, and thrust opposes drag.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "l9",
+  "a": "LP",
+  "q": "How does cold weather affect lithium batteries?",
+  "o": [
+   "It reduces usable capacity, so flight time drops",
+   "It increases flight time",
+   "It has no effect"
+  ],
+  "c": 0,
+  "x": "Cold batteries deliver less capacity and voltage. Keep them warm and land with extra margin.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "l10",
+  "a": "LP",
+  "q": "You fly downwind away from home. What should you plan for?",
+  "o": [
+   "A slower, battery-hungry return into a headwind",
+   "A faster return",
+   "No difference"
+  ],
+  "c": 0,
+  "x": "Groundspeed drops into a headwind, so the trip back uses more battery.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "l11",
+  "a": "LP",
+  "q": "Adding a heavier payload will usually:",
+  "o": [
+   "Shorten flight time and reduce climb rate",
+   "Improve stability in all cases",
+   "Lengthen flight time"
+  ],
+  "c": 0,
+  "x": "More weight needs more thrust, which drains the battery faster and leaves less performance in reserve.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "l12",
+  "a": "LP",
+  "q": "Where should you find a drone's weight and balance limits?",
+  "o": [
+   "The manufacturer's documentation",
+   "The FAA sectional chart",
+   "The Remote ID broadcast"
+  ],
+  "c": 0,
+  "x": "Use the manufacturer's data for weight, balance and performance limits.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o13",
+  "a": "OPS",
+  "q": "\"I can do it\" signals which hazardous attitude?",
+  "o": [
+   "Macho",
+   "Impulsivity",
+   "Anti-authority"
+  ],
+  "c": 0,
+  "x": "The antidote to macho is: Taking chances is foolish.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o14",
+  "a": "OPS",
+  "q": "What is the antidote to resignation?",
+  "o": [
+   "I'm not helpless. I can make a difference.",
+   "Follow the rules.",
+   "It could happen to me."
+  ],
+  "c": 0,
+  "x": "Resignation (\"What's the use?\") is countered by remembering you can act.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o15",
+  "a": "OPS",
+  "q": "The 3P model of risk management stands for:",
+  "o": [
+   "Perceive, Process, Perform",
+   "Plan, Prepare, Proceed",
+   "Pilot, Plane, Programming"
+  ],
+  "c": 0,
+  "x": "Perceive hazards, process their risk, then perform the best action.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o16",
+  "a": "OPS",
+  "q": "What does DECIDE begin with?",
+  "o": [
+   "Detect a change",
+   "Decide quickly",
+   "Declare an emergency"
+  ],
+  "c": 0,
+  "x": "DECIDE: Detect, Estimate, Choose, Identify, Do, Evaluate.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o17",
+  "a": "OPS",
+  "q": "How long do your eyes take to fully adapt to the dark?",
+  "o": [
+   "About 30 minutes",
+   "About 2 minutes",
+   "About 2 hours"
+  ],
+  "c": 0,
+  "x": "Night vision takes around 30 minutes to fully adapt, and bright light resets it.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o18",
+  "a": "OPS",
+  "q": "At night, how should you look at a dim object?",
+  "o": [
+   "Slightly off-center, not straight at it",
+   "Straight at it",
+   "Through a red filter only"
+  ],
+  "c": 0,
+  "x": "Rod cells around the center of the eye see dim light best, so use off-center viewing.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o19",
+  "a": "OPS",
+  "q": "Dizziness and tingling fingers under stress may be:",
+  "o": [
+   "Hyperventilation; slow your breathing",
+   "Dehydration; drink coffee",
+   "Normal; keep flying"
+  ],
+  "c": 0,
+  "x": "Hyperventilation comes from breathing too fast. Slow, controlled breathing fixes it.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o20",
+  "a": "OPS",
+  "q": "A headache and fatigue on a hot day of flying may signal:",
+  "o": [
+   "Dehydration",
+   "Hypoxia",
+   "Carbon monoxide poisoning"
+  ],
+  "c": 0,
+  "x": "Drink water regularly. Dehydration degrades judgment before you feel very thirsty.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ },
+ {
+  "id": "o21",
+  "a": "OPS",
+  "q": "ATC reports traffic at your 3 o'clock. Where do you look?",
+  "o": [
+   "To your right",
+   "Straight ahead",
+   "Behind you"
+  ],
+  "c": 0,
+  "x": "Traffic is called by clock position relative to your direction of travel: 12 is ahead, 3 is right.",
+  "r": "Aeronautical Information Manual, ch. 4",
+  "fig": null
+ },
+ {
+  "id": "o22",
+  "a": "OPS",
+  "q": "How is 1,500 ft said on the radio?",
+  "o": [
+   "One thousand five hundred",
+   "Fifteen hundred",
+   "One five zero zero"
+  ],
+  "c": 0,
+  "x": "Altitudes are spoken in thousands and hundreds.",
+  "r": "Aeronautical Information Manual, ch. 4",
+  "fig": null
+ },
+ {
+  "id": "o23",
+  "a": "OPS",
+  "q": "During preflight you find a nicked propeller. What should you do?",
+  "o": [
+   "Replace it before flight",
+   "Fly carefully at low speed",
+   "Tape over the nick"
+  ],
+  "c": 0,
+  "x": "Damaged props cause vibration and can fail in flight.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o24",
+  "a": "OPS",
+  "q": "Where should you calibrate a drone's compass?",
+  "o": [
+   "Away from metal structures and vehicles",
+   "Next to your car",
+   "On a steel bridge"
+  ],
+  "c": 0,
+  "x": "Metal and electrical sources distort the magnetic field and cause bad heading data.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o25",
+  "a": "OPS",
+  "q": "Why is the 2.4 GHz control link weaker in a dense city?",
+  "o": [
+   "Radio interference from Wi-Fi and other devices",
+   "The FAA limits it",
+   "Buildings boost the signal too much"
+  ],
+  "c": 0,
+  "x": "Crowded radio spectrum and obstructions can shorten range and cause link loss.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o26",
+  "a": "OPS",
+  "q": "Who may perform maintenance on a small UAS?",
+  "o": [
+   "The remote PIC or others, following the manufacturer's instructions",
+   "Only FAA-certified mechanics",
+   "Only the manufacturer"
+  ],
+  "c": 0,
+  "x": "Maintenance should follow the manufacturer's guidance. Keeping records is recommended.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o27",
+  "a": "OPS",
+  "q": "Why set a return-to-home altitude before flight?",
+  "o": [
+   "So the drone clears trees and buildings if the link drops",
+   "To save battery",
+   "It's only needed at night"
+  ],
+  "c": 0,
+  "x": "Return-to-home flies a set path. Set the altitude above nearby obstacles.",
+  "r": "Remote Pilot Study Guide (FAA-G-8082-22)",
+  "fig": null
+ },
+ {
+  "id": "o28",
+  "a": "OPS",
+  "q": "Situational awareness means:",
+  "o": [
+   "Knowing what's happening around the flight and what's likely next",
+   "Watching only the screen",
+   "Memorizing the checklist"
+  ],
+  "c": 0,
+  "x": "Good awareness covers the aircraft, airspace, weather, people and how they are changing.",
+  "r": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)",
+  "fig": null
+ }
+]
